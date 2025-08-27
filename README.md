@@ -64,33 +64,33 @@ All arguments are optional, as you can connect to a network when already running
 
 ## Roadmap
 
-See the [open issues](https://github.com/schkwve/zircon/issues) for a list of proposed features (and known issues).
+See the [open issues](https://github.com/cre0z/zircon/issues) for a list of proposed features (and known issues).
 
-- [Top Feature Requests](https://github.com/schkwve/zircon/issues?q=label%3Aenhancement+is%3Aopen+sort%3Areactions-%2B1-desc) (Add your votes using the 👍 reaction)
-- [Top Bugs](https://github.com/schkwve/zircon/issues?q=is%3Aissue+is%3Aopen+label%3Abug+sort%3Areactions-%2B1-desc) (Add your votes using the 👍 reaction)
-- [Newest Bugs](https://github.com/schkwve/zircon/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
+- [Top Feature Requests](https://github.com/cre0z/zircon/issues?q=label%3Aenhancement+is%3Aopen+sort%3Areactions-%2B1-desc) (Add your votes using the 👍 reaction)
+- [Top Bugs](https://github.com/cre0z/zircon/issues?q=is%3Aissue+is%3Aopen+label%3Abug+sort%3Areactions-%2B1-desc) (Add your votes using the 👍 reaction)
+- [Newest Bugs](https://github.com/cre0z/zircon/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
 
 ## Support
 
 Reach out to the maintainer at one of the following places:
 
-- [GitHub issues](https://github.com/schkwve/zircon/issues/new?assignees=&labels=question&template=04_SUPPORT_QUESTION.md&title=support%3A+)
+- [GitHub issues](https://github.com/cre0z/zircon/issues/new?assignees=&labels=question&template=04_SUPPORT_QUESTION.md&title=support%3A+)
 - Mail at [schkwve@gmail.com](mailto:schkwve@gmail.com)
-- Discord at `ethernet.rj45`
+- Discord at `creozthagreatest`
 
 ## Contributing
 
 First off, thanks for taking the time to contribute! Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Any contributions you make will benefit everybody else and are **greatly appreciated**.
 
-For a place to start, take a look at [GitHub issues](https://github.com/schkwve/zircon/issues?q=is%3Aopen+is%3Aissue+label%3Abug) to fix, or our [TODO list](TODO).
+For a place to start, take a look at [GitHub issues](https://github.com/cre0z/zircon/issues?q=is%3Aopen+is%3Aissue+label%3Abug) to fix, or our [TODO list](TODO).
 
 Please read [our contribution guidelines](docs/CONTRIBUTING.md), and thank you for being involved!
 
 ## Authors & contributors
 
-The original setup of this repository is by [Jozef Nagy](https://github.com/schkwve).
+The original setup of this repository is by [Jozef Nagy](https://github.com/cre0z).
 
-For a full list of all authors and contributors, see [the contributors page](https://github.com/schkwve/zircon/contributors).
+For a full list of all authors and contributors, see [the contributors page](https://github.com/cre0z/zircon/contributors).
 
 ## Security
 
